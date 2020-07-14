@@ -28,5 +28,5 @@ O Projeto tem como ideia principal poder espalhar e interagir informações por 
     1. Pensar em casos onde pode ser usado em Gincana;
 1. Deve possuir o sistema de informar que é dono de uma localidade (exemplo, universidade, condomínio, shopping)
     1. Esta funcionalidade pode ser monetizada;
-    1. Tem objetivo de agrupar informações de um determinado local (desenho de polígono) deve ser aprovado;
+    1. Tem objetivo de agrupar informações (timeline) de um determinado local (desenho de polígono) deve ser aprovado;
     1. Usuários comum, poderão favoritar locais, pra poder ter um nível de interação (a definir) mesmo a distancia.
